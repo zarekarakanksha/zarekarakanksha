@@ -1,128 +1,107 @@
-# 👋 Hey, I'm Akanksha Zarekar!
+# 👋 Hi, I'm Akanksha Zarekar
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG;Building+Intelligent+Applications" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG)" />
+\</p>
 
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/zarekarakanksha">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="YOUR_LINKEDIN_URL">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://github.com/zarekarakanksha](https://github.com/zarekarakanksha)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+\</p>
 
 ---
 
 ## 💫 About Me
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 🎓 Education
-B.Tech – AI & Data Science
-
-**VIT Pune**
-
-</td>
-<td width="50%" align="center">
-
-### 🤖 Interests
-AI/ML • Agentic AI
-
-RAG • LLM Orchestration
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🔭 Building
-AI-powered applications
-
-RAG-based systems
-
-</td>
-<td width="50%" align="center">
-
-### 🌱 Learning
-Multi-Agent Systems
-
-LLM Orchestration • Cloud
-
-</td>
-</tr>
-</table>
+- 🎓 B.Tech graduate in AI & Data Science from VIT Pune.
+- 💻 Work with Python, C++, SQL and Machine Learning.
+- 🤖 Interested in Generative AI, LLMs and AI applications.
+- 🌱 Currently exploring Agentic AI and RAG.
 
 ## 💻 Tech Stack
 
-<table>
-<tr>
-<td align="center" width="50%">
+\<table>
+\<tr>
+\<td align="center" bgcolor="#172554" width="50%">
 
-### 🐍 Programming & Data
+**🐍 Programming**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,mysql,sqlite&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=python,cpp,js&theme=dark](https://skillicons.dev/icons?i=python,cpp,js\&theme=dark)"/>
 
-</td>
-<td align="center" width="50%">
+\</td>
+\<td align="center" bgcolor="#164E63" width="50%">
 
-### 🧠 AI & Machine Learning
+**📊 Data Science & ML**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)"/>
 
-**NumPy • Pandas • Matplotlib**
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas)"/>
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
+\</td>
+\</tr>
+\<tr>
+\<td align="center" bgcolor="#3B0764">
 
-### ⚡ GenAI & Backend
+**🤖 GenAI & Backend**
 
-<img src="https://skillicons.dev/icons?i=fastapi,redis&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=fastapi,redis&theme=dark](https://skillicons.dev/icons?i=fastapi,redis\&theme=dark)"/>
 
-**LangChain • Groq • RAG**
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain)"/>
+\<img src="[https://img.shields.io/badge/Groq-F55036?style=flat-square](https://img.shields.io/badge/Groq-F55036?style=flat-square)"/>
 
-</td>
-<td align="center" width="50%">
+\</td>
+\<td align="center" bgcolor="#14532D">
 
-### ☁️ Cloud & Tools
+**☁️ Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark](https://skillicons.dev/icons?i=aws,docker,linux,git,github\&theme=dark)"/>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\<tr>
+\<td align="center" bgcolor="#713F12">
 
-## 🚀 Featured Projects
+**🗄️ Databases**
 
-| Project | Description |
-|---|---|
-| 🤖 Conversational Data Assistant | Natural language-based dataset analysis |
-| 📈 Financial Intelligence System | Multi-agent financial research |
-| 🌍 Air Quality Mapper | Satellite-based air quality classification |
-| 🛰️ Hyperspectral Classification | ML/DL-based image classification |
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,sqlite\&theme=dark)"/>
 
-## 📊 GitHub Analytics
+\</td> \<td align="center" bgcolor="#312E81">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zarekarakanksha&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**📈 Visualization**
 
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=zarekarakanksha&theme=tokyonight&hide_border=true" />
-</p>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=flat-square\&logo=tableau\&logoColor=white)"/>
 
-## ✨ Dev Quote
+\</td> \</tr> \</table>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+## 🔭 Currently Working On
 
-<p align="center">
-  <b>💙 Learn • Build • Experiment • Repeat</b>
-</p>
+- RAG application development with FastAPI.
+- LLM integration, semantic caching and session memory.
+
+## 🌱 Currently Learning
+
+- Agentic AI and multi-agent orchestration.
+- RAG architectures, retrieval and tool calling.
+
+## 🎯 Interested Roles
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/AI%2FML_Engineer-2563EB?style=flat-square](https://img.shields.io/badge/AI%2FML_Engineer-2563EB?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data_Scientist-7C3AED?style=flat-square](https://img.shields.io/badge/Data_Scientist-7C3AED?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI_Developer-0891B2?style=flat-square](https://img.shields.io/badge/Generative_AI_Developer-0891B2?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python_Developer-CA8A04?style=flat-square](https://img.shields.io/badge/Python_Developer-CA8A04?style=flat-square)"/>
+\</p>
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=zarekarakanksha&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=zarekarakanksha\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Learn • Build • Grow\</i>
+\</p>
