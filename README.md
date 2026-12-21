@@ -1,112 +1,128 @@
 # 👋 Hey, I'm Akanksha Zarekar!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG;Building+Intelligent+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG;Building+Intelligent+Applications)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Python+Developer;Exploring+Agentic+AI+%26+RAG;Building+Intelligent+Applications" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)">\</a>
-&#x20; \<a href="[https://github.com/zarekarakanksha](https://github.com/zarekarakanksha)">\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)">\</a>
-\</p>
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/zarekarakanksha">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-### 💫 About Me
+## 💫 About Me
 
-\<table> \<tr> \<td width="50%" bgcolor="#161B22">
+<table>
+<tr>
+<td width="50%" align="center">
 
-**🎓 Education**
-
+### 🎓 Education
 B.Tech – AI & Data Science
 
-VIT Pune
+**VIT Pune**
 
-\</td> \<td width="50%" bgcolor="#161B22">
+</td>
+<td width="50%" align="center">
 
-**🤖 Interests**
-
+### 🤖 Interests
 AI/ML • Agentic AI
 
 RAG • LLM Orchestration
 
-\</td> \</tr> \<tr> \<td width="50%" bgcolor="#161B22">
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 
-**🔭 Currently Building**
-
+### 🔭 Building
 AI-powered applications
 
 RAG-based systems
 
-\</td>
-\<td width="50%" bgcolor="#161B22">
+</td>
+<td width="50%" align="center">
 
-**🌱 Currently Learning**
-
+### 🌱 Learning
 Multi-Agent Systems
 
 LLM Orchestration • Cloud
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-### 💻 Tech Stack
+## 💻 Tech Stack
 
-\<table> \<tr> \<td align="center" width="50%" bgcolor="#1D3557">
+<table>
+<tr>
+<td align="center" width="50%">
 
-**🐍 Programming & Data**
+### 🐍 Programming & Data
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,js,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,mysql,sqlite\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,mysql,sqlite&theme=dark" />
 
-\</td>
-\<td align="center" width="50%" bgcolor="#243B53">
+</td>
+<td align="center" width="50%">
 
-**🧠 AI & Machine Learning**
+### 🧠 AI & Machine Learning
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" />
 
-\<br>
-NumPy • Pandas • Matplotlib
+**NumPy • Pandas • Matplotlib**
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" bgcolor="#283747">
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
-**⚡ Generative AI & Backend**
+### ⚡ GenAI & Backend
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,redis&theme=dark](https://skillicons.dev/icons?i=fastapi,redis\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=fastapi,redis&theme=dark" />
 
-\<br>
-LangChain • Groq • RAG
+**LangChain • Groq • RAG**
 
-\</td> \<td align="center" bgcolor="#3A506B">
+</td>
+<td align="center" width="50%">
 
-**☁️ Cloud & Developer Tools**
+### ☁️ Cloud & Tools
 
-\<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark](https://skillicons.dev/icons?i=aws,docker,linux,git,github\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark" />
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-| Project                          | Description                                 |
-| :------------------------------- | :------------------------------------------ |
-| 🤖 Conversational Data Assistant | Natural language-based dataset analysis     |
-| 📈 Financial Intelligence System | Multi-agent financial research and analysis |
-| 🌍 Air Quality Mapper            | Satellite-based air quality classification  |
-| 🛰️ Hyperspectral Classification | ML/DL-based spectral image classification   |
+| Project | Description |
+|---|---|
+| 🤖 Conversational Data Assistant | Natural language-based dataset analysis |
+| 📈 Financial Intelligence System | Multi-agent financial research |
+| 🌍 Air Quality Mapper | Satellite-based air quality classification |
+| 🛰️ Hyperspectral Classification | ML/DL-based image classification |
 
-### 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=zarekarakanksha&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api?username=zarekarakanksha\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=12)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha&layout=compact&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=12)" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zarekarakanksha&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zarekarakanksha&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=zarekarakanksha&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=zarekarakanksha\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=zarekarakanksha&theme=tokyonight&hide_border=true" />
+</p>
 
-### ✨ A Little Motivation
+## ✨ Dev Quote
 
-\<p align="center">   \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" /> \</p>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
 
-\<p align="center">   \<b>💙 Learn. Build. Experiment. Repeat.\</b> \</p>
+<p align="center">
+  <b>💙 Learn • Build • Experiment • Repeat</b>
+</p>
